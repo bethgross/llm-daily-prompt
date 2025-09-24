@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments / tooling
+.venv/
+.env
+.env.*
+.uv/
+
+# macOS
+.DS_Store
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data outputs
+responses/*.parquet
